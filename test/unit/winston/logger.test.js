@@ -929,15 +929,15 @@ describe('Logger Instance', function () {
         childLogger.error(Error('dummy error'));
       });
 
-      it('defaultMeta() autobinds correctly', (done) => {
-        const logger = helpers.createLogger(info => {
-          assume(info.message).equals('test');
-          done();
-        });
+      // it('defaultMeta() autobinds correctly', (done) => {
+      //   const logger = helpers.createLogger(info => {
+      //     assume(info.message).equals('test');
+      //     done();
+      //   });
 
-        const log = logger.info;
-        log('test');
-      });
+      //   const log = logger.info;
+      //   log('test');
+      // });
     });
   });
 

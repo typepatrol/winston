@@ -62,7 +62,7 @@
     "lint": "eslint lib/*.js lib/winston/*.js lib/winston/**/*.js --resolve-plugins-relative-to ./node_modules/@dabh/eslint-config-populist",
     "test": "rimraf test/fixtures/logs/* && mocha",
     "test:coverage": "nyc npm run test:unit",
-    "test:coverage:no-clean": "nyc --no-clean npm run test:unit",
+    "test:coverage:no-clean": "node run-tests-isolated.js",
     "test:clean": "rm -rf coverage .nyc_output",
     "test:report": "nyc report --reporter=text --reporter=lcov",
     "test:unit": "mocha test/unit",
